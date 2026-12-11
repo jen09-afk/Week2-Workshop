@@ -1,0 +1,163 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3edff;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    background-color: #8e44ad;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #d8b4fe;
+    color: #4b0082;
+}
+
+/* Main Layout */
+.layout {
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    background-color: #e4d5ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #8e44ad;
+}
+
+h2 {
+    color: #6a0dad;
+    margin-bottom: 15px;
+}
+
+/* Course Cards */
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+article {
+    flex: 1;
+    background-color: #f3edff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #c9a7eb;
+}
+
+article:hover {
+    background-color: #e4d5ff;
+}
+
+article img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 10px;
+}
+
+article h3 {
+    color: #6a0dad;
+    margin-bottom: 8px;
+}
+
+/* Study Tips */
+ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Links */
+a {
+    color: #8e44ad;
+}
+
+section a {
+    font-weight: bold;
+}
+
+/* Announcements */
+aside h2 {
+    color: #6a0dad;
+}
+
+.announcement {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #9b59b6;
+}
+
+.announcement h3 {
+    color: #8e44ad;
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #4b0082;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
